@@ -43,7 +43,7 @@ button:focus-visible{outline:4px solid var(--papel);outline-offset:6px;border-ra
     <h1>Para ti</h1>
     <p>Quería regalarte algo que no se guardara en un cajón, sino en la memoria.</p>
     <p>Gracias por estar, por reírte conmigo y por hacer mejores los días comunes. Esto es para que tengamos unos cuantos que no lo sean.</p>
-    <p><strong>Con todo mi cariño.</strong></p>
+    <p><strong>Con todo mi cariño y mi amor, Ale</strong></p>
   </div>
   <button id="caja" type="button">
     <svg viewBox="0 0 300 270" aria-hidden="true">
@@ -119,8 +119,24 @@ dl{display:flex;flex-wrap:wrap;gap:10px 26px;margin:0}dt{font-size:13px;color:#7
     <h2 id="tit" tabindex="-1">¡Nos vamos a Cartagena!</h2>
   </div>
   <div class="pases" id="pases"></div>
+  <style>
+  .fotos{max-width:1040px;margin:0 auto;padding:44px 20px 10px;text-align:center}
+  .fotos h2{font-size:clamp(28px,7.4vw,42px);margin-bottom:26px}
+  .fotos div{display:flex;flex-wrap:wrap;gap:30px;align-items:center;justify-content:center}
+  .fotos img{display:block;width:min(100%,300px);height:auto;background:var(--papel);border:12px solid var(--papel);border-bottom-width:42px;border-radius:4px;box-shadow:7px 9px 0 #042f34;transform:rotate(-2.5deg)}
+  .fotos img:nth-child(2){transform:rotate(2deg)}.fotos img:nth-child(3){transform:rotate(-1.2deg)}
+  </style>
+  <section class="fotos">
+    <h2>Los recuerdos que ya tenemos</h2>
+    <div>
+      <img src="foto1.jpg" alt="Los dos sentados bajo un corazón rojo gigante">
+      <img src="foto3.jpg" alt="Los tres abrazados y sonriendo en una celebración">
+      <img src="foto2.jpg" alt="Risas en las rocas, frente al mar">
+    </div>
+  </section>
   <div class="fin">
-    <p>Murallas, mar Caribe, balcones con flores y ni una sola prisa. Tú pones las ganas, yo pongo el viaje.</p>
+    <p>Y ahora viene el próximo: murallas, mar Caribe, balcones con flores y ni una sola prisa. Tú pones las ganas, yo pongo el viaje.</p>
+    <p style="margin-top:14px;font-weight:800;color:var(--sol)">Con todo mi cariño y mi amor, Ale</p>
     <small>Vale de regalo. No es una tarjeta de embarque.</small>
     <button id="otra" type="button">Volver a envolver</button>
   </div>
