@@ -22,11 +22,11 @@ button:focus-visible{outline:4px solid var(--papel);outline-offset:6px;border-ra
 <body>
 
 <style>
-#antes{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(18px,4vh,36px);padding:28px 20px;overflow:hidden;background:radial-gradient(circle at 50% 68%,#ff7d6e 0 26%,transparent 26.2%),var(--coral)}
+#antes{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(18px,4vh,36px);padding:28px 20px;overflow:hidden;background:var(--coral)}
 .nota{background:var(--papel);max-width:440px;padding:24px 26px;border-radius:6px;transform:rotate(-1.5deg);box-shadow:8px 10px 0 var(--rosa)}
 .nota h1{font-size:clamp(32px,9vw,44px);color:var(--rosa);margin-bottom:12px}
 .nota p+p{margin-top:10px}
-#caja{display:flex;flex-direction:column;align-items:center;padding:0}
+#caja{background:radial-gradient(circle at 50% 46%,#ff7d6e 0 138px,transparent 139px);width:100%;padding:14px 0 0;display:flex;flex-direction:column;align-items:center}
 #caja svg{width:min(68vw,290px);height:auto;overflow:visible;animation:late 2.6s ease-in-out infinite}
 #caja b{margin-top:12px;background:var(--sol);padding:12px 26px;border-radius:99px;font-weight:800}
 #tapa{transform-origin:270px 110px;transition:transform .8s cubic-bezier(.3,-.3,.5,1)}
@@ -45,6 +45,23 @@ button:focus-visible{outline:4px solid var(--papel);outline-offset:6px;border-ra
     <p>Gracias por estar, por reírte conmigo y por hacer mejores los días comunes. Esto es para que tengamos unos cuantos que no lo sean.</p>
     <p><strong>Con todo mi cariño y mi amor, Ale</strong></p>
   </div>
+  <style>
+  .fotos{width:100%;max-width:520px;text-align:center;color:var(--papel)}
+  .fotos h2{font-size:clamp(26px,7vw,38px);margin-bottom:20px}
+  .fotos div{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:center}
+  .fotos img{display:block;width:100%;height:auto;border:9px solid var(--papel);border-bottom-width:26px;border-radius:4px;box-shadow:6px 8px 0 var(--rosa);transform:rotate(-2.5deg)}
+  .fotos img:nth-child(2){transform:rotate(2deg)}
+  .fotos img:nth-child(3){grid-column:1/-1;width:84%;justify-self:center;transform:rotate(-1.2deg)}
+  </style>
+  <section class="fotos">
+    <h2>Los recuerdos que ya tenemos</h2>
+    <div>
+      <img src="foto1.jpg" width="886" height="1100" alt="Los dos sentados bajo un corazón rojo gigante">
+      <img src="foto2.jpg" width="1000" height="1085" alt="Risas en las rocas, frente al mar">
+      <img src="foto3.jpg" width="830" height="736" alt="Los tres abrazados y sonriendo en una celebración">
+    </div>
+    <h2 style="margin:38px 0 0">Y el que viene está aquí</h2>
+  </section>
   <button id="caja" type="button">
     <svg viewBox="0 0 300 270" aria-hidden="true">
       <ellipse cx="156" cy="258" rx="140" ry="12" fill="#c9304a"/>
@@ -119,23 +136,8 @@ dl{display:flex;flex-wrap:wrap;gap:10px 26px;margin:0}dt{font-size:13px;color:#7
     <h2 id="tit" tabindex="-1">¡Nos vamos a Cartagena!</h2>
   </div>
   <div class="pases" id="pases"></div>
-  <style>
-  .fotos{max-width:1040px;margin:0 auto;padding:44px 20px 10px;text-align:center}
-  .fotos h2{font-size:clamp(28px,7.4vw,42px);margin-bottom:26px}
-  .fotos div{display:flex;flex-wrap:wrap;gap:30px;align-items:center;justify-content:center}
-  .fotos img{display:block;width:min(100%,300px);height:auto;background:var(--papel);border:12px solid var(--papel);border-bottom-width:42px;border-radius:4px;box-shadow:7px 9px 0 #042f34;transform:rotate(-2.5deg)}
-  .fotos img:nth-child(2){transform:rotate(2deg)}.fotos img:nth-child(3){transform:rotate(-1.2deg)}
-  </style>
-  <section class="fotos">
-    <h2>Los recuerdos que ya tenemos</h2>
-    <div>
-      <img src="foto1.jpg" alt="Los dos sentados bajo un corazón rojo gigante">
-      <img src="foto3.jpg" alt="Los tres abrazados y sonriendo en una celebración">
-      <img src="foto2.jpg" alt="Risas en las rocas, frente al mar">
-    </div>
-  </section>
   <div class="fin">
-    <p>Y ahora viene el próximo: murallas, mar Caribe, balcones con flores y ni una sola prisa. Tú pones las ganas, yo pongo el viaje.</p>
+    <p>Murallas, mar Caribe, balcones con flores y ni una sola prisa. Tú pones las ganas, yo pongo el viaje.</p>
     <p style="margin-top:14px;font-weight:800;color:var(--sol)">Con todo mi cariño y mi amor, Ale</p>
     <small>Vale de regalo. No es una tarjeta de embarque.</small>
     <button id="otra" type="button">Volver a envolver</button>
