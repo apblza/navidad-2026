@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Un regalo para ti</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chango&family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light;--coral:#f0525a;--rosa:#c9304a;--sol:#ffca3a;--mar:#0f9d9a;--hondo:#07474d;--papel:#fffaf0;--tinta:#32131b}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--coral);color:var(--tinta);font:17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Chango,Figtree,sans-serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+button:focus-visible{outline:4px solid var(--papel);outline-offset:6px;border-radius:14px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#antes{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(18px,4vh,36px);padding:28px 20px;overflow:hidden;background:radial-gradient(circle at 50% 68%,#ff7d6e 0 26%,transparent 26.2%),var(--coral)}
+.nota{background:var(--papel);max-width:440px;padding:24px 26px;border-radius:6px;transform:rotate(-1.5deg);box-shadow:8px 10px 0 var(--rosa)}
+.nota h1{font-size:clamp(32px,9vw,44px);color:var(--rosa);margin-bottom:12px}
+.nota p+p{margin-top:10px}
+#caja{display:flex;flex-direction:column;align-items:center;padding:0}
+#caja svg{width:min(68vw,290px);height:auto;overflow:visible;animation:late 2.6s ease-in-out infinite}
+#caja b{margin-top:12px;background:var(--sol);padding:12px 26px;border-radius:99px;font-weight:800}
+#tapa{transform-origin:270px 110px;transition:transform .8s cubic-bezier(.3,-.3,.5,1)}
+.abre #caja svg{animation:tiembla .16s linear 6}
+.vuela #tapa{transform:translate(90px,-420px) rotate(50deg)}
+.vuela #luz{opacity:1}
+#luz{opacity:0;transition:opacity .4s}
+.vuela #caja b{visibility:hidden}
+@keyframes late{0%,70%,100%{transform:none}78%{transform:rotate(-3deg)}86%{transform:rotate(3deg)}93%{transform:rotate(-1deg)}}
+@keyframes tiembla{25%{transform:translate(-6px,2px) rotate(-3deg)}75%{transform:translate(6px,-2px) rotate(3deg)}}
+</style>
+<main id="antes">
+  <div class="nota">
+    <h1>Para ti</h1>
+    <p>Quería regalarte algo que no se guardara en un cajón, sino en la memoria.</p>
+    <p>Gracias por estar, por reírte conmigo y por hacer mejores los días comunes. Esto es para que tengamos unos cuantos que no lo sean.</p>
+    <p><strong>Con todo mi cariño.</strong></p>
+  </div>
+  <button id="caja" type="button">
+    <svg viewBox="0 0 300 270" aria-hidden="true">
+      <ellipse cx="156" cy="258" rx="140" ry="12" fill="#c9304a"/>
+      <path id="luz" d="M42 110 L-40 -160 H340 L258 110Z" fill="#ffca3a" opacity=".6"/>
+      <rect x="38" y="104" width="224" height="152" rx="6" fill="#0f9d9a"/>
+      <path d="M200 104h56a6 6 0 0 1 6 6v140a6 6 0 0 1-6 6h-56z" fill="#0b7f80"/>
+      <rect x="128" y="104" width="44" height="152" fill="#ffca3a"/><rect x="158" y="104" width="14" height="152" fill="#eda81f"/>
+      <g id="tapa">
+        <rect x="24" y="72" width="252" height="46" rx="7" fill="#17b3ae"/>
+        <path d="M200 72h69a7 7 0 0 1 7 7v32a7 7 0 0 1-7 7h-69z" fill="#0f9d9a"/>
+        <rect x="126" y="72" width="48" height="46" fill="#ffca3a"/><rect x="160" y="72" width="14" height="46" fill="#eda81f"/>
+        <path d="M150 72C120 12 58 0 56 36c-2 30 54 38 94 36z" fill="#ffca3a"/><path d="M150 72C130 42 86 24 82 40c-2 16 34 30 68 32z" fill="#d98f12"/>
+        <path d="M150 72c30-60 92-72 94-36 2 30-54 38-94 36z" fill="#ffca3a"/><path d="M150 72c20-30 64-48 68-32 2 16-34 30-68 32z" fill="#d98f12"/>
+        <rect x="134" y="52" width="32" height="28" rx="9" fill="#ffdc75"/>
+      </g>
+    </svg>
+    <b>Toca para abrirlo</b>
+  </button>
+</main>
+
+<style>
+#despues{background:var(--hondo);color:var(--papel);min-height:100%}
+.vista{position:relative;background:#ff9a62;overflow:hidden}
+.vista svg{display:block;width:100%;height:clamp(390px,62vh,600px);margin-bottom:-1px}
+.vista h2{position:absolute;inset:clamp(20px,4vh,44px) 16px auto;text-align:center;font-size:clamp(32px,8.6vw,52px);color:var(--tinta)}
+#avion{animation:vuelo 7s ease-out both}
+@keyframes vuelo{from{transform:translate(-560px,90px)}}
+.pases{display:grid;gap:22px;max-width:900px;margin:0 auto;padding:30px 16px 8px}
+.pase{display:grid;grid-template-columns:minmax(0,1fr) 112px;background:var(--papel);color:var(--tinta);border-radius:16px;overflow:hidden;animation:sube .8s .3s both cubic-bezier(.2,.9,.3,1.2)}
+.pase+.pase{animation-delay:.55s}
+@keyframes sube{from{transform:translateY(120px);opacity:0}}
+.pase header{grid-column:1/-1;background:var(--sol);padding:10px 18px;font-weight:800;display:flex;justify-content:space-between;gap:10px}
+.pase+.pase header{background:var(--coral)}
+.cuerpo{padding:16px 18px 18px}
+.ruta{display:flex;align-items:center;gap:10px;font:400 clamp(28px,8vw,46px)/1 Chango,sans-serif}
+.ruta svg{flex:1;height:26px;max-width:150px}
+.ciud{display:flex;justify-content:space-between;max-width:330px;font-size:14px;margin:4px 0 14px}
+dl{display:flex;flex-wrap:wrap;gap:10px 26px;margin:0}dt{font-size:13px;color:#7b5a55}dd{margin:0;font-weight:800}
+.talon{border-left:3px dashed #d9c7ad;padding:16px 10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;font-size:14px}
+.talon strong{font:400 26px/1 Chango,sans-serif;color:var(--rosa)}
+.fin{max-width:560px;margin:0 auto;padding:26px 20px 48px;text-align:center}
+.fin p{font-size:19px}.fin small{display:block;margin-top:14px;font-size:14px;color:#a9d5d2}
+.fin button{margin-top:18px;min-height:46px;padding:0 24px;border-radius:99px;background:var(--mar);color:#fff;font-weight:800}
+.conf{position:fixed;top:-20px;width:10px;height:16px;z-index:9;pointer-events:none;animation:cae 3.4s linear both}
+@keyframes cae{to{transform:translate(var(--x),108vh) rotate(var(--r));opacity:.9}}
+</style>
+<main id="despues" hidden>
+  <div class="vista">
+    <svg viewBox="0 -90 800 610" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Atardecer en Cartagena: la Torre del Reloj, las murallas, el mar y un avión llegando">
+      <defs><linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff8a5c"/><stop offset="1" stop-color="#ffd36b"/></linearGradient><linearGradient id="agua" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1fb5ad"/><stop offset="1" stop-color="#07474d"/></linearGradient></defs>
+      <rect y="-90" width="800" height="610" fill="url(#cielo)"/>
+      <circle cx="545" cy="330" r="86" fill="#fff0b8"/>
+      <path d="M0 372c60-34 120-20 170-32 60-14 90 12 150 6 90-10 150 20 240 8s160-24 240 0v90H0z" fill="#f2785c"/>
+      <g id="avion"><path d="M20 236Q190 150 420 170" fill="none" stroke="#fffaf0" stroke-width="4" stroke-dasharray="4 13" stroke-linecap="round"/><g transform="translate(462 172) rotate(4)"><path d="M-44-8-62-34h14l22 24z" fill="#c9304a"/><path d="M-50-9H28c22 0 34 6 34 11S48 12 28 12h-60c-12 0-18-12-18-21z" fill="#fffaf0"/><path d="M-32 12h60c20 0 33-5 34-10-8 4-24 5-40 5h-70c4 3 9 5 16 5z" fill="#e5cfbb"/><path d="M12 2-20 40h-14L-14 2z" fill="#0f9d9a"/><path d="M-20-3h46" stroke="#07474d" stroke-width="5" stroke-dasharray="5 6"/></g></g>
+      <rect y="410" width="800" height="110" fill="url(#agua)"/>
+      <path d="M485 424h120M505 442h80M520 460h50" stroke="#fff0b8" stroke-width="5" stroke-linecap="round"/>
+      <!-- murallas -->
+      <path d="M0 372h30v-14h26v14h30v-14h26v14h30v-14h26v14h30v-14h26v14h30v-14h26v14h30v-14h26v14h30v-14h26v14h30v68H0z" fill="#b8683f"/><path d="M0 408h422v32H0z" fill="#93492f"/>
+      <!-- torre del reloj -->
+      <path d="M196 440V318h176v122z" fill="#ffca3a"/><path d="M318 318h54v122h-54z" fill="#e8a32a"/>
+      <path d="M188 308h192v14H188z" fill="#fffaf0"/>
+      <path d="M212 440v-50a18 18 0 0 1 36 0v50zM266 440v-60a18 18 0 0 1 36 0v60zM322 440v-50a18 18 0 0 1 36 0v50z" fill="#5a2430"/>
+      <path d="M244 308v-84h80v84z" fill="#ffca3a"/><path d="M298 224h26v84h-26z" fill="#e8a32a"/><path d="M238 216h92v11h-92z" fill="#fffaf0"/>
+      <circle cx="284" cy="264" r="22" fill="#fffaf0" stroke="#5a2430" stroke-width="4"/><path d="M284 250v14l10 6" fill="none" stroke="#5a2430" stroke-width="4" stroke-linecap="round"/>
+      <path d="M252 216v-34h64v34z" fill="#fffaf0"/><path d="M264 216v-18a7 7 0 0 1 14 0v18zM290 216v-18a7 7 0 0 1 14 0v18z" fill="#5a2430"/>
+      <path d="M246 184 284 122l38 62z" fill="#c9304a"/><path d="M284 122l38 62h-26z" fill="#96203a"/><path d="M284 124v-20" stroke="#5a2430" stroke-width="4"/>
+      <!-- palmeras -->
+      <g id="palma"><path d="M664 450c8-60 4-110-14-160l12-3c22 52 24 104 20 163z" fill="#6b2f2c"/><path d="M656 290c-30-34-70-30-92 6 34-14 60-10 92-6zM656 290c-14-42-50-58-84-42 36 6 58 18 84 42zM656 290c0-44 28-70 66-64-30 14-48 34-66 64zM656 290c26-32 70-32 92 4-34-14-62-12-92-4zM656 290c-28-4-60 20-60 58 18-28 36-42 60-58zM656 290c30-2 58 24 56 62-16-30-32-46-56-62z" fill="#07605c"/></g>
+      <use href="#palma" transform="translate(-440 96) scale(.8)"/>
+      <path d="M0 440h800v14c-120 10-210-6-330 2S180 462 0 456z" fill="#ffe0a0" opacity=".9"/>
+    </svg>
+    <h2 id="tit" tabindex="-1">¡Nos vamos a Cartagena!</h2>
+  </div>
+  <div class="pases" id="pases"></div>
+  <div class="fin">
+    <p>Murallas, mar Caribe, balcones con flores y ni una sola prisa. Tú pones las ganas, yo pongo el viaje.</p>
+    <small>Vale de regalo. No es una tarjeta de embarque.</small>
+    <button id="otra" type="button">Volver a envolver</button>
+  </div>
+</main>
+
+<script>
+{
+const $=i=>document.getElementById(i),quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const pasajeros=['Tú','Yo'];
+$('pases').innerHTML=pasajeros.map(p=>`<article class="pase"><header><span>Pasaje de regalo</span><span>Ida y vuelta</span></header>
+<div class="cuerpo"><div class="ruta">SCL<svg viewBox="0 0 150 26" aria-label="a"><path d="M4 13h118" stroke="#0f9d9a" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/><path d="M124 3l22 10-22 10 5-10z" fill="#0f9d9a"/></svg>CTG</div>
+<div class="ciud"><span>Santiago, Chile</span><span>Cartagena, Colombia</span></div>
+<dl><div><dt>Pasajero</dt><dd>${p}</dd></div><div><dt>Fecha</dt><dd>La elegimos juntos</dd></div></dl></div>
+<div class="talon"><span>Destino</span><strong>CTG</strong><span>Cartagena de Indias</span></div></article>`).join('');
+function confeti(){
+  if(quieto)return;
+  const c=['#ffca3a','#0f9d9a','#fffaf0','#c9304a','#ff7d6e'];
+  for(let i=0;i<60;i++){const e=document.createElement('i');e.className='conf';
+    e.style.cssText=`left:${Math.random()*100}%;background:${c[i%5]};--x:${Math.random()*160-80}px;--r:${Math.random()*1400-700}deg;animation-delay:${Math.random()*1.2}s`;
+    document.body.append(e);setTimeout(()=>e.remove(),5000)}
+}
+let ocupado=false;
+$('caja').addEventListener('click',()=>{
+  if(ocupado)return;ocupado=true;
+  const a=$('antes');a.classList.add('abre');
+  setTimeout(()=>{a.classList.add('vuela');confeti()},quieto?0:950);
+  setTimeout(()=>{a.hidden=true;$('despues').hidden=false;scrollTo(0,0);$('tit').focus({preventScroll:true})},quieto?0:1900);
+});
+$('otra').addEventListener('click',()=>{ocupado=false;$('despues').hidden=true;$('antes').className='';$('antes').hidden=false;scrollTo(0,0)});
+}
+</script>
+<style>#tit:focus{outline:0}</style>
+</body>
+</html>
