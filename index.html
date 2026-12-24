@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Tu regalo de Navidad</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:32px 20px;background:#123c2d;color:#fbf6ea;font-family:Georgia,"Times New Roman",serif;text-align:center;line-height:1.55}
+main{width:100%;max-width:440px}
+h1{font-size:clamp(2rem,9vw,2.7rem);font-weight:400;font-style:italic;line-height:1.15;margin:0 0 12px;text-wrap:balance}
+p{margin:0 auto;max-width:34ch;font-size:1.08rem}
+.card{position:relative;margin:32px 0;aspect-ratio:1.586;border-radius:16px;background:#fbf6ea;color:#123c2d;overflow:hidden;box-shadow:0 14px 34px #0006}
+.face{outline:0;position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px}
+.face span{font-size:1.05rem}
+.face strong{font-size:clamp(2.7rem,14vw,4.1rem);font-weight:700;line-height:1.15;color:#a3262a;font-variant-numeric:lining-nums}
+.wrap{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:none;font:inherit;color:#fff}
+.half{position:absolute;top:0;bottom:0;width:50%;background:#a3262a;transition:transform .9s cubic-bezier(.6,0,.2,1)}
+.l{left:0;border-right:11px solid #e0b354}.r{right:0;border-left:11px solid #e0b354}
+.tag{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#fbf6ea;color:#123c2d;padding:12px 22px;border-radius:8px;font-size:1.1rem;white-space:nowrap;transition:opacity .25s}
+.wrap:focus-visible{outline:3px solid #fff;outline-offset:-6px}
+.open .l{transform:translateX(-101%)}.open .r{transform:translateX(101%)}.open .tag{opacity:0}
+.open .wrap{pointer-events:none}
+.after{visibility:hidden}.open~.after{visibility:visible}
+@media(prefers-reduced-motion:reduce){.half,.tag{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<h1>¡Feliz Navidad!</h1>
+<p>Este es un pequeño símbolo de lo especial que eres para nosotros.</p>
+<div class="card" id="card">
+  <div class="face" id="face" tabindex="-1" aria-hidden="true"><span>Gift card de regalo</span><strong>$100.000</strong><span>pesos chilenos, para lo que más te guste</span></div>
+  <button class="wrap" id="open" type="button"><i class="half l"></i><i class="half r"></i><span class="tag">Toca para abrir</span></button>
+</div>
+<p class="after">Para usarla, muéstrale esta pantalla a quien te entregó la carta.</p>
+</main>
+<noscript><style>.wrap{display:none}.after{visibility:visible}</style></noscript>
+<script>
+document.getElementById('open').onclick=function(){
+  document.getElementById('card').classList.add('open');
+  var f=document.getElementById('face');f.removeAttribute('aria-hidden');f.focus({preventScroll:true});
+  this.tabIndex=-1;this.setAttribute('aria-hidden','true');
+};
+</script>
+</body>
+</html>
